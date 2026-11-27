@@ -12,6 +12,9 @@
     <img src="https://img.shields.io/badge/license-MIT-2ea043" alt="MIT License" />
     <img src="https://img.shields.io/badge/privacy-100%25%20browser--local-333333" alt="100% Browser-Local" />
   </p>
+  <p>
+    <strong>Live Demo:</strong> <a href="https://doctorlestrange.github.io/CrypteaseWeb/">https://doctorlestrange.github.io/CrypteaseWeb/</a>
+  </p>
 </div>
 
 ---
