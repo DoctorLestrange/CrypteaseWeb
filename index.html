@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cryptease — Local Authenticated Text Encryption</title>
+    <meta
+      name="description"
+      content="Private, browser-local authenticated text encryption utility supporting AES-GCM, ChaCha20-Poly1305, PBKDF2 passphrases, and legacy 3DES/DES."
+    />
+    <meta property="og:title" content="Cryptease — Local Authenticated Text Encryption" />
+    <meta
+      property="og:description"
+      content="Private, browser-local authenticated text encryption utility supporting AES-GCM, ChaCha20-Poly1305, PBKDF2 passphrases, and legacy 3DES/DES."
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#161616" />
+    <link rel="icon" type="image/svg+xml" href="./shield-dark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Outfit:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('cryptease.theme');
+          var isLight = saved === 'light';
+          if (isLight) {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+          var icon = document.querySelector('link[rel="icon"]');
+          if (icon) {
+            icon.setAttribute('href', isLight ? './shield-light.svg' : './shield-dark.svg');
+          }
+          var themeColor = document.querySelector('meta[name="theme-color"]');
+          if (themeColor) {
+            themeColor.setAttribute('content', isLight ? '#fbfaf7' : '#161616');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

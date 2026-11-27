@@ -1,0 +1,5 @@
+{
+  "name": "Cryptease",
+  "description": "Private, browser-local authenticated text encryption utility supporting AES-GCM, ChaCha20-Poly1305, PBKDF2 passphrases, and legacy 3DES/DES.",
+  "requestFramePermissions": []
+}
